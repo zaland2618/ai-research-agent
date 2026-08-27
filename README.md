@@ -282,3 +282,7 @@ fractions of a cent; the web search credits are usually the binding constraint.
 
 Python 3.11+. Tested on Python 3.14 with LangGraph 1.2, FastAPI 0.141,
 OpenAI SDK 3.3, Pydantic 2.13.
+
+## License
+
+[MIT](LICENSE) © Zaland Aman Khan
